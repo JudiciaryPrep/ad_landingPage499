@@ -85,8 +85,14 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #1b
 @media(min-width:900px){.cycle{max-width:none;grid-template-columns:1fr auto 1fr auto 1fr auto 1fr auto 1fr;align-items:center}.arrow{transform:rotate(-90deg)}}
 
 .ph{aspect-ratio:4/3;border:2px dashed var(--line);border-radius:12px;display:grid;place-items:center;text-align:center;padding:12px;color:var(--mute);font-size:14px;background:var(--card)}
+.founder-img{width:100%;max-width:320px;aspect-ratio:4/5;object-fit:cover;object-position:50% 0;justify-self:center;border-radius:16px;border:3px solid var(--maroon);display:block}
+.alum{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+.alum img{width:min(220px,100%);height:auto;aspect-ratio:1;object-fit:contain;display:block;margin:0 auto 10px}
+.alum b{display:block;font-size:19px;color:var(--hd)}
+.alum span{color:var(--mute);font-size:15px}
 .founder{display:grid;gap:22px;align-items:center;margin-top:20px}
 @media(min-width:760px){.founder{grid-template-columns:320px 1fr}}
+
 
 .ody{background:var(--maroon);color:#fff;border-radius:20px;padding:32px 24px}
 .ody h2{color:#fff}
@@ -230,11 +236,11 @@ footer b{color:var(--ink)}
   <div class="wrap">
     <h2>Learn from Experienced Judiciary Educators</h2>
     <div class="founder">
-      <div class="ph">[Add founder photograph from judiciaryprep.com]</div>
+      <img class="founder-img" src="assets/Raghuvendra.jpg" alt="Mr. Raghvendra Pratap Singh, Founder of Judiciary Prep" loading="lazy">
       <div>
         <h3 style="font-size:26px">Mr. Raghvendra Pratap Singh</h3>
         <p style="color:var(--mute);margin:8px 0 0">Founder · RMLNLU Alumnus · 9+ years of teaching experience in CLAT UG/PG and Judiciary preparation.</p>
-        <p class="note">Add other faculty profiles here only with details confirmed by the Judiciary Prep team.</p>
+        
       </div>
     </div>
   </div>
@@ -261,12 +267,11 @@ footer b{color:var(--ink)}
 <section class="alt">
   <div class="wrap">
     <h2>Students Trust Their Preparation with Judiciary Prep</h2>
-    <p class="lead">Real students, real words.</p>
+    <p class="lead">Our alumni, our proudest results.</p>
     <div class="grid g3">
-      <!-- Add genuine video testimonials / results from judiciaryprep.com. No unverified names or ranks. -->
-      <div class="ph">[Video testimonial 1 – add embed]</div>
-      <div class="ph">[Video testimonial 2 – add embed]</div>
-      <div class="ph">[Verified result / student photo]</div>
+      <figure class="alum"><img src="assets/alumni/saba_fatima%20Rank%20229%20UP%20PCSJ%202018.png" alt="Saba Fatima, Rank 229, UP PCS-J 2018" loading="lazy"><figcaption><b>Saba Fatima</b><span>Rank 229 · UP PCS-J 2018</span></figcaption></figure>
+      <figure class="alum"><img src="assets/alumni/Mansi%20Singh%20Rank%207%20Jharkhand%202020.png" alt="Mansi Singh, Rank 7, Jharkhand 2020" loading="lazy"><figcaption><b>Mansi Singh</b><span>Rank 7 · Jharkhand 2020</span></figcaption></figure>
+      <figure class="alum"><img src="assets/alumni/hirendra%20Pandey%20Rank%207%20Bihar%20APO%202024.png" alt="Hirendra Pandey, Rank 7, Bihar APO 2024" loading="lazy"><figcaption><b>Hirendra Pandey</b><span>Rank 7 · Bihar APO 2024</span></figcaption></figure>
     </div>
   </div>
 </section>
@@ -329,7 +334,7 @@ footer b{color:var(--ink)}
 <script>
 /* ============ CONFIGURATION – EDIT THESE ============ */
 var CONFIG = {
-  CHECKOUT_URL: "",              // TODO: ₹499 payment/checkout URL
+  CHECKOUT_URL: "https://rzp.io/rzp/6jY51dU",   // Razorpay payment link (₹499)
   WHATSAPP: "917309077226",
   WA_TEXT: "Hi, I want to know more about the ₹499 UP PCS-J 30-day programme.",
   META_PIXEL_ID: "",             // TODO
